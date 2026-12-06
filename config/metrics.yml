@@ -1,0 +1,16 @@
+metrics:
+  order_count:
+    expression: "COUNT(DISTINCT order_id)"
+    description: "Number of distinct orders."
+  total_item_value:
+    expression: "SUM(price + freight_value)"
+    description: "Item price plus freight value summed across order items."
+    table: "olist_order_items_dataset"
+  average_review_score:
+    expression: "AVG(review_score)"
+    description: "Average customer review score."
+    table: "olist_order_reviews_dataset"
+  late_delivery_rate:
+    expression: "AVG(CASE WHEN order_delivered_customer_date > order_estimated_delivery_date THEN 1.0 ELSE 0.0 END)"
+    description: "Share of delivered orders whose delivery timestamp exceeded the estimated delivery timestamp."
+    table: "olist_orders_dataset"

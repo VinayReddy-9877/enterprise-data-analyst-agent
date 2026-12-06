@@ -1,0 +1,31 @@
+questions:
+  - id: route_01
+    question: "What is total revenue by region?"
+    expected_route: sql
+  - id: route_02
+    question: "Which category has the most orders?"
+    expected_route: sql
+  - id: route_03
+    question: "Forecast the next 6 months of orders."
+    expected_route: forecasting
+  - id: route_04
+    question: "Predict next quarter sales from this time series."
+    expected_route: forecasting
+  - id: route_05
+    question: "What is the correlation between price and freight value?"
+    expected_route: statistics
+  - id: route_06
+    question: "Is the difference in review score statistically significant?"
+    expected_route: statistics
+  - id: route_07
+    question: "In this A/B experiment, what is the conversion lift?"
+    expected_route: experiment
+  - id: route_08
+    question: "Compare control group and variant conversion."
+    expected_route: experiment
+  - id: route_09
+    question: "Plot monthly orders as a chart."
+    expected_route: visualization
+  - id: route_10
+    question: "Visualize revenue by state."
+    expected_route: visualization

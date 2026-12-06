@@ -1,0 +1,30 @@
+metrics:
+  revenue:
+    sql: SUM(revenue)
+    column: revenue
+    operation: sum
+    description: Delivered item price plus freight, in BRL; not accounting revenue or profit.
+  orders:
+    sql: COUNT(*)
+    operation: count
+    description: Number of placed orders, including cancelled orders.
+  delivered orders:
+    sql: SUM(delivered)
+    column: delivered
+    operation: sum
+    description: Number of orders with delivered status.
+  late delivery rate:
+    sql: AVG(is_late)
+    column: is_late
+    operation: mean
+    description: Fraction of delivered orders with both actual and estimated delivery dates that arrived late.
+  average review score:
+    sql: AVG(review_score)
+    column: review_score
+    operation: mean
+    description: Mean latest available review per order, excluding missing reviews.
+  average delivery days:
+    sql: AVG(delivery_days)
+    column: delivery_days
+    operation: mean
+    description: Mean elapsed days from purchase to customer delivery for eligible orders.
